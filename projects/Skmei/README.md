@@ -1,5 +1,3 @@
-# Skmei 1.0.34 · Amazfit Balance 2
+# Skmei · Amazfit Balance 2
 
-[Скачать ZPK](../../dist/Skmei-1.0.34-Balance2.zpk) · [QR для Zepp](../../dist/Skmei-1.0.34-zepp-qr.png) · [Превью](preview.png)
-
-Убрано внутреннее кольцо вокруг циферблата. Безель с месяцами, ободки трёх показателей, стрелки, шкалы и 12 тап-зон сохранены.
+[Актуальная версия 1.0.36 и QR для Zepp](https://github.com/lepilinvitold-boop/Amazfit-watchfaces/tree/main/projects/Skmei).
