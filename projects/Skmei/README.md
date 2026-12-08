@@ -1,5 +1,3 @@
-# Skmei 1.0.31 · Amazfit Balance 2
+# Skmei · Amazfit Balance 2
 
-[Скачать ZPK](../../dist/Skmei-1.0.31-Balance2.zpk) · [QR для Zepp](../../dist/Skmei-1.0.31-zepp-qr.png) · [Превью](preview-1.0.31.png)
-
-Внутренний металл приглушён до графита, рамки калорий и стресса сохранены. На оригинальном безеле подчистили следы правок. Прорези часовой и минутной стрелок удлинены, красные вставки только в острых кончиках внутри стального контура.
+[Актуальная версия 1.0.36 и QR для Zepp](https://github.com/lepilinvitold-boop/Amazfit-watchfaces/tree/main/projects/Skmei).
