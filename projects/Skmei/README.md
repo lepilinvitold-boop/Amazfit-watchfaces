@@ -1,7 +1,3 @@
-# Skmei 1.0.11 · Amazfit Balance 2
+# Skmei · Amazfit Balance 2
 
-![Превью](preview.png)
-
-[ZPK](../../dist/Skmei-1.0.11-Balance2.zpk) · [QR для Zepp](../../dist/Skmei-1.0.11-zepp-qr.png)
-
-Восстановлены заводские сегменты и часовые цифры Heiyan. Профиль внутреннего канта одинаков по окружности. Кант проверен во всех 12 фонах внутри пакета. Отображение на часах требует подтверждения.
+[Актуальная версия 1.0.36 и QR для Zepp](https://github.com/lepilinvitold-boop/Amazfit-watchfaces/tree/main/projects/Skmei).
