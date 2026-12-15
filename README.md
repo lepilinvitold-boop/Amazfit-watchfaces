@@ -1,5 +1,12 @@
 # Циферблаты для Amazfit Balance 2
 
+## Основные версии Amber Graphite и Spectrum 2
+
+| Проект и версия | Установка | Скачать |
+| --- | --- | --- |
+| **Amber Graphite 1.0.5** | [QR для Zepp](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Amber-Graphite-1.0.5-Balance2-QR.png) | [ZPK](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Amber-Graphite-1.0.5-Balance2-test.zpk) |
+| **Spectrum 2 1.0.0** | [QR для Zepp](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Spectrum-2-1.0.0-Balance2-QR.png) | [ZPK](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Spectrum-2-1.0.0-Balance2-test.zpk) |
+
 Доступны версии: Owl Steel 0.94.6, SDDC639Ru 2.7.1 (Lime) и SDDC639Ru 2.6.1 (красная секундная стрелка).
 
 | Версия | Установка | Скачать |
