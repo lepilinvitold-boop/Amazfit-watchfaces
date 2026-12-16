@@ -31,3 +31,11 @@ Skmei 2 v1.0.29 для Amazfit Balance 2.
 
 - [QR для Zepp](dist/Skmei-2-1.0.29-zepp-qr.png)
 - [ZPK](dist/Skmei-2-1.0.29-Balance2.zpk)
+
+## Alloy Trio
+
+**Alloy Trio 1.0.1** для Amazfit Balance 2. Крупная дата на русском в формате «СРД 16.12», три цвета и полный AOD без секунд.
+
+- [QR для Zepp](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Alloy-Trio-1.0.1-Balance2-QR.png)
+- [Скачать ZPK](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Alloy-Trio-1.0.1-Balance2-test.zpk)
+- [Превью](https://raw.githubusercontent.com/lepilinvitold-boop/Amazfit-watchfaces/main/dist/Alloy-Trio-1.0.1-Graphite.png)
