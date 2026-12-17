@@ -1,7 +1,3 @@
-# Galaxy mod grey 1.0.12 · Amazfit Balance 2
+# Galaxy mod grey · Amazfit Balance 2
 
-[QR для Zepp](zepp-qr.png) · [Скачать ZPK](../../dist/Galaxy-mod-grey-1.0.12-Balance2.zpk) · [Превью](preview.png)
-
-Серый циферблат с кольцом месяцев и мелкой минутной разметкой. Тап по «6» скрывает стрелки, по «3» открывает обратный отсчёт, по оси — будильник, по рамке времени и даты — календарь.
-
-Сканируйте QR в режиме разработчика Zepp.
+Прежние сборки убраны. Актуальная версия находится [в основной ветке](https://github.com/lepilinvitold-boop/Amazfit-watchfaces/tree/main/projects/Galaxy-mod-grey).
